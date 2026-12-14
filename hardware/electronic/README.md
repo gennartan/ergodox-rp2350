@@ -40,6 +40,21 @@ Both halves therefore need:
 - UART TX/RX wiring between the two halves;
 - a common ground between the two halves.
 
+### Split UART assembly
+
+The split USB-C port `J2` carries UART on the cable's D− and D+ conductors.
+Populate two 0805 0 Ω resistors per PCB. Use the matching KiCad 10 assembly
+variant for both BOM and component position exports, with DNP parts excluded.
+
+| PCB | Assembly variant | Fit | J2 D− | J2 D+ |
+| --- | --- | --- | --- | --- |
+| `LeftHand`, `ErgoDoxCustom` | `LeftHand` | R91, R92 | RX (R91) | TX (R92) |
+| `RightHand` | `RightHand` | R93, R94 | TX (R93) | RX (R94) |
+
+The default variant leaves all four links unpopulated. Fit only one pair per
+board. To swap a board's UART assignment, remove its fitted pair before
+installing the other pair.
+
 ## Left Hand
 
 The left-hand hardware lives in:
