@@ -16,10 +16,9 @@ The keyboard is built as two independent halves:
 - `production/v1`: generated fabrication outputs for the first hardware
   revision, split by hand.
 
-Each hand has the same general role: scan its local switches, drive its local
-indicator LEDs, and expose the split communication connector. The firmware
-selects whether the build represents the left or right hand, then labels key
-events before sending them to the keyboard runtime.
+Each hand scans its local switches and exposes the split communication
+connector. The firmware selects whether the build represents the left or right
+hand, then labels key events before sending them to the keyboard runtime.
 
 ## Split Structure
 
@@ -37,7 +36,6 @@ operation.
 Both halves therefore need:
 
 - local key switch inputs;
-- local LED drive circuitry;
 - power rails for the controller and peripherals;
 - UART TX/RX wiring between the two halves;
 - a common ground between the two halves.
@@ -51,9 +49,8 @@ The left-hand hardware lives in:
 - `LeftHand.kicad_pcb`
 - `production/v1/LeftHand`
 
-The left hand is one half of the split keyboard and should expose the same
-functional blocks as the right hand: key inputs, LEDs, controller power, USB,
-and UART split communication.
+The left and right hands each provide key inputs, controller power, USB, and
+UART split communication.
 
 ## Right Hand
 
@@ -68,13 +65,13 @@ The right hand is the matching half of the split keyboard. In the current
 firmware layout it can also act as the USB-connected half, receiving split
 events from the other side and sending the final HID report to the host.
 
-## Known Fixes Needed
+## Changes Since v1
 
-The current hardware revision still needs these corrections before the next
-production release:
-
-- Left hand: change the USB/UART power reference from `3V3` to `VBUS` (`5V`).
-- Right hand: replace the NPN transistor used for the LEDs with a MOSFET.
+- The split USB-C connector (`J2`) uses `VBUS` on all layouts. The left-hand
+  and generic layouts previously connected its power pads to `+3.3V`.
+- The indicator LED circuit was removed from the shared schematic and the
+  right-hand PCB while the driver is redesigned. The four former LED GPIOs
+  are marked unconnected in the schematic.
 
 ## Production Notes
 
