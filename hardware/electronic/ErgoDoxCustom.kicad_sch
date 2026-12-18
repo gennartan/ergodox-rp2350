@@ -3490,18 +3490,6 @@
 		(uuid "f7771239-92d2-4f95-aae0-c2bae08563e4")
 	)
 	(no_connect
-		(at 134.62 162.56)
-		(uuid "baeb4ba3-7096-48f8-b5a2-4bff82cbdb44")
-	)
-	(no_connect
-		(at 134.62 165.1)
-		(uuid "e1ddc82d-ee98-4b56-b4bf-fd3405dfe5ca")
-	)
-	(no_connect
-		(at 134.62 167.64)
-		(uuid "8f05538d-f999-4652-bba7-bb39bdbd118e")
-	)
-	(no_connect
 		(at 134.62 170.18)
 		(uuid "9268c45f-4040-480a-98fd-4e14da6d040a")
 	)
@@ -5826,6 +5814,27 @@
 		)
 		(uuid "ff89dd92-9fea-4398-9134-c3d85292f073")
 	)
+	(wire
+		(pts
+			(xy 134.62 162.56)
+			(xy 135.89 162.56)
+		)
+		(uuid "2493c82c-7c7d-4f74-bb22-37ad92adec7b")
+	)
+	(wire
+		(pts
+			(xy 134.62 165.1)
+			(xy 135.89 165.1)
+		)
+		(uuid "66fcd492-9a39-4737-bfae-4d9614e7b2ef")
+	)
+	(wire
+		(pts
+			(xy 134.62 167.64)
+			(xy 135.89 167.64)
+		)
+		(uuid "8922aa6f-9ece-461e-84ed-d241780ce077")
+	)
 	(label "GPIO7"
 		(at 134.62 76.2 0)
 		(effects
@@ -6461,6 +6470,39 @@
 				(hide yes)
 			)
 		)
+	)
+	(global_label "LED_SDA"
+		(shape input)
+		(at 135.89 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a117a679-ad6f-4926-97dd-81f81898970b")
+	)
+	(global_label "LED_SCL"
+		(shape input)
+		(at 135.89 165.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d756e927-835e-4d5e-91a9-b63481dc48fb")
+	)
+	(global_label "LED_EN"
+		(shape input)
+		(at 135.89 167.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a7f42235-96e7-4fc8-960f-9b1bdd794bfc")
 	)
 	(sheet
 		(at 207.01 150.495)
@@ -8638,6 +8680,44 @@
 			(project "ErgoDoxCustom"
 				(path "/ec74a689-2190-4f38-8b01-2a5004f05ec1"
 					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 26.67 163.83)
+		(size 34.29 11.43)
+		(fields_autoplaced)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0)
+		)
+		(uuid "e92e8ff7-898c-48f8-9afc-2027cdb8df10")
+		(property "Sheetname" "Lighting"
+			(at 26.67 163.19500000000002 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "lighting.kicad_sch"
+			(at 26.67 175.895 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ErgoDoxCustom"
+				(path "/ec74a689-2190-4f38-8b01-2a5004f05ec1"
+					(page "42")
 				)
 			)
 		)
