@@ -55,6 +55,17 @@ The default variant leaves all four links unpopulated. Fit only one pair per
 board. To swap a board's UART assignment, remove its fitted pair before
 installing the other pair.
 
+## Cherry MX switch clearance
+
+The shared hot-swap footprint defines a 16.10 mm square courtyard centered on
+the switch stem, with 0.25 mm clearance on each side of the 15.60 mm housing.
+Place the hot-swap footprint on the back of the PCB so the housing courtyard
+appears on the front and the socket courtyard appears on the back.
+
+Run KiCad DRC after placement. Front-side components overlapping the switch
+housing courtyard are errors. Components require courtyards for this check.
+The bare mounting-hole footprint (H99) is exempt from the courtyard requirement.
+
 ## Left Hand
 
 The left-hand hardware lives in:
