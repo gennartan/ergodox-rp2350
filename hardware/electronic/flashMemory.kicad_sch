@@ -1605,6 +1605,10 @@
 		(pin "1"
 			(uuid "9c6f38a7-51d5-4a98-996d-112895f389c6")
 		)
+				(property "LCSC PN" "C17168"
+			(at 123.19 72.39 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(instances
 			(project "ErgoDoxCustom"
 				(path "/ec74a689-2190-4f38-8b01-2a5004f05ec1/f88d7676-65fb-4b5c-80ff-bcb88c8fcad4"

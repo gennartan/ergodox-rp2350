@@ -5835,6 +5835,22 @@
 		)
 		(uuid "8922aa6f-9ece-461e-84ed-d241780ce077")
 	)
+	(wire
+		(pts
+			(xy 45.72 147.32)
+			(xy 58.42 147.32)
+		)
+		(uuid "e6054852-ea9c-4d87-9c5e-bb47aff42b42")
+	)
+	(text "HAND_SELECT: R99=L / R100=R (RP2350 GPIO39)"
+		(at 45.72 160.02 0)
+		(effects
+			(font
+				(size 0.7 0.7)
+			)
+		)
+		(uuid "81e717f2-be91-4e7c-9d2d-862458c7eb9f")
+	)
 	(label "GPIO7"
 		(at 134.62 76.2 0)
 		(effects
@@ -5904,16 +5920,6 @@
 			(justify left bottom)
 		)
 		(uuid "13aa3474-f964-4408-aa94-58d076eff58a")
-	)
-	(label "GPIO39"
-		(at 134.62 157.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1c3909a8-4f80-4ef0-bae1-b4cca0118682")
 	)
 	(label "GPIO46_ADC6"
 		(at 134.62 177.8 0)
@@ -6345,6 +6351,26 @@
 		)
 		(uuid "f690ab87-98c7-4c1f-bb48-1ecbdc0bd4e0")
 	)
+	(label "HAND_SELECT"
+		(at 134.62 157.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1e00a345-2cbe-4542-86ac-cf63b23ca72b")
+	)
+	(label "HAND_SELECT"
+		(at 45.72 147.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f998f07f-9b04-4e57-8626-bb794a0e633f")
+	)
 	(global_label "GPIO0"
 		(shape output)
 		(at 31.75 76.2 180)
@@ -6503,6 +6529,28 @@
 			(justify left)
 		)
 		(uuid "a7f42235-96e7-4fc8-960f-9b1bdd794bfc")
+	)
+	(global_label "GND"
+		(shape input)
+		(at 45.72 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "89d67a89-b3de-427b-92d0-59f1f2d51573")
+	)
+	(global_label "+3.3V"
+		(shape input)
+		(at 58.42 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "31881818-5bb9-4a3d-b6a7-3c759983206f")
 	)
 	(sheet
 		(at 207.01 150.495)
@@ -11410,6 +11458,220 @@
 			(project "ErgoDoxCustom"
 				(path "/ec74a689-2190-4f38-8b01-2a5004f05ec1"
 					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 45.72 151.13 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "e327860b-ea06-48d8-8b24-8f2ea5231c2b")
+		(property "Reference" "R99"
+			(at 47.752 151.13 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 45.72 151.13 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 43.942 151.13 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 151.13 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "GPIO39 hand-identification strap, populate on LeftHand only"
+			(at 45.72 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC PN" "C96345"
+			(at 45.72 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0805JR-070RL"
+			(at 45.72 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 45.72 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Populate_LeftHand" "Yes"
+			(at 45.72 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Populate_RightHand" "No"
+			(at 45.72 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "ErgoDoxCustom"
+				(path "/ec74a689-2190-4f38-8b01-2a5004f05ec1"
+					(reference "R99")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 58.42 151.13 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "4e5bda86-945c-4420-b07b-ddbbbae21b4b")
+		(property "Reference" "R100"
+			(at 60.452 151.13 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 58.42 151.13 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 56.642 151.13 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 151.13 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "GPIO39 hand-identification strap, populate on RightHand only"
+			(at 58.42 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC PN" "C96345"
+			(at 58.42 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0805JR-070RL"
+			(at 58.42 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 58.42 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Populate_LeftHand" "No"
+			(at 58.42 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Populate_RightHand" "Yes"
+			(at 58.42 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "ErgoDoxCustom"
+				(path "/ec74a689-2190-4f38-8b01-2a5004f05ec1"
+					(reference "R100")
 					(unit 1)
 				)
 			)
