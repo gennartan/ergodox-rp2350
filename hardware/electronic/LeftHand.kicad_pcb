@@ -18964,12 +18964,11 @@
 			)
 		)
 	)
-	(footprint "Inductor_SMD:L_0805_2012Metric"
+	(footprint "Library:L_Abracon_AOTA-B201610S3R3-101-T"
 		(layer "F.Cu")
 		(uuid "f70c504b-85f8-4b0c-a1a1-36ecd6445cdf")
 		(at 76.7 47.5 -90)
-		(descr "Inductor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 80, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
-		(tags "inductor")
+		(descr "Abracon AOTA-B201610S3R3-101-T, 0806, 2.0 x 1.6 mm; winding dot on pad 1 (+1V1 for RP2350)")
 		(property "Reference" "L1"
 			(at 2.6 0 180)
 			(layer "F.SilkS")
@@ -18992,40 +18991,58 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 0 0 90)
+		(property "Datasheet" "https://abracon.com/datasheets/AOTA-B201610S3R3-101-T.pdf"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4604d2f2-2629-4a31-aacf-c3262a13f796")
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
-		(property "Description" "Inductor"
-			(at 0 0 90)
+		(property "Description" "3.3 µH shielded power inductor for the RP2350 regulator"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "47424d36-3ec8-41aa-8d2c-75a44b85949c")
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
-		(property "LCSC PN" "C1046"
-			(at 0 0 270)
-			(unlocked yes)
+		(property "LCSC PN" "C42411119"
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "398d8cdb-5671-48ca-b6ee-ddbc3bdd55dc")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AOTA-B201610S3R3-101-T"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4243e77e-de64-4e48-aff1-12e9dfe85745")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Abracon"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4ec75e9e-b260-471b-a4d4-72d3eecc40b8")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -19035,91 +19052,65 @@
 		(sheetfile "power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start -0.399622 0.56)
-			(end 0.399622 0.56)
+		(fp_circle
+			(center -1 1.12)
+			(end -0.88 1.12)
 			(stroke
-				(width 0.12)
+				(width 0)
 				(type solid)
 			)
+			(fill yes)
 			(layer "F.SilkS")
-			(uuid "c47b6323-72c3-4353-ab87-bae214235328")
-		)
-		(fp_line
-			(start -0.399622 -0.56)
-			(end 0.399622 -0.56)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "86c10985-f792-43df-a910-890ec47d54c7")
+			(uuid "0978c2bc-0572-4b8f-91cc-cba398ebacd1")
 		)
 		(fp_rect
-			(start -1.75 -0.85)
-			(end 1.75 0.85)
+			(start -1.75 -1.05)
+			(end 1.75 1.05)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "1af19697-e158-4b83-a845-e66c66fbc2d8")
+			(uuid "52229d07-0612-4d3c-85bc-b6780b9269bc")
 		)
 		(fp_rect
-			(start -1 -0.45)
-			(end 1 0.45)
+			(start -1 -0.8)
+			(end 1 0.8)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.Fab")
-			(uuid "c30640a3-7eb7-4e07-a395-cf7cf4b64aa7")
+			(uuid "5064f35b-0cb1-4f8a-825f-8e2d4ec92905")
 		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(uuid "3b6a2e86-81ec-4fdc-908b-667490e24792")
-			(effects
-				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
-				)
+		(fp_circle
+			(center -0.62 0.45)
+			(end -0.47 0.45)
+			(stroke
+				(width 0)
+				(type solid)
 			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "a42f5785-8c11-4522-af63-c2407ac14800")
 		)
-		(pad "1" smd roundrect
-			(at -1.0625 0 270)
-			(size 0.875 1.2)
+		(pad "1" smd rect
+			(at -1 0 270)
+			(size 1 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
 			(net "+1V1")
-			(pinfunction "1")
-			(pintype "passive")
 			(uuid "35ae7025-eaca-4811-a360-57f2ea626a4d")
 		)
-		(pad "2" smd roundrect
-			(at 1.0625 0 270)
-			(size 0.875 1.2)
+		(pad "2" smd rect
+			(at 1 0 270)
+			(size 1 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
 			(net "/Power/VREG_LX")
-			(pinfunction "2")
-			(pintype "passive")
 			(uuid "9cf7b419-774d-4f3d-bb18-11e5c58d641b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0805_2012Metric.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
@@ -29090,7 +29081,7 @@
 	)
 	(segment
 		(start 75.9 49.6)
-		(end 77.2 49.6)
+		(end 77.4 49.6)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "GND")
@@ -29129,8 +29120,8 @@
 		(uuid "8f7fff29-7b56-4ec7-b94f-ebfb78fab8f9")
 	)
 	(segment
-		(start 77.2 49.6)
-		(end 78.175 48.625)
+		(start 77.4 49.6)
+		(end 78.175 48.825)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "GND")
@@ -29207,6 +29198,14 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "bc29c276-91f4-4c3d-910e-0053dd7a5f52")
+	)
+	(segment
+		(start 78.175 48.825)
+		(end 78.175 48.825)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "be88c437-94e7-48a7-9ff0-c177e8a77192")
 	)
 	(segment
 		(start 79.05 47.78)
@@ -57837,8 +57836,8 @@
 		(uuid "d8c4d491-041c-4e86-a7cb-9b6271479444")
 	)
 	(segment
-		(start 75.05 46.5)
-		(end 76.7 48.15)
+		(start 74.93 46.5)
+		(end 76.7 48.27)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/Power/VREG_LX")
@@ -57846,14 +57845,14 @@
 	)
 	(segment
 		(start 73.4 46.5)
-		(end 75.05 46.5)
+		(end 74.93 46.5)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/Power/VREG_LX")
 		(uuid "7bc7f01a-c89f-487d-a643-3a3de699e63e")
 	)
 	(segment
-		(start 76.7 48.15)
+		(start 76.7 48.27)
 		(end 76.7 48.5625)
 		(width 0.2)
 		(layer "F.Cu")

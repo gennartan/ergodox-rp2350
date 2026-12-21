@@ -3989,7 +3989,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
+		(property "Footprint" "Library:L_Abracon_AOTA-B201610S3R3-101-T"
 			(at 171.45 73.66 0)
 			(effects
 				(font
@@ -3998,7 +3998,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://abracon.com/datasheets/AOTA-B201610S3R3-101-T.pdf"
 			(at 171.45 73.66 0)
 			(effects
 				(font
@@ -4007,7 +4007,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "3.3 µH shielded power inductor for the RP2350 regulator"
 			(at 171.45 73.66 0)
 			(effects
 				(font
@@ -4016,7 +4016,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C1046"
+		(property "LCSC PN" "C42411119"
 			(at 171.45 73.66 0)
 			(effects
 				(font
@@ -4030,6 +4030,14 @@
 		)
 		(pin "2"
 			(uuid "40c37357-5852-405e-abe3-6737d54bffa4")
+		)
+				(property "MPN" "AOTA-B201610S3R3-101-T"
+			(at 171.45 73.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+				(property "Manufacturer" "Abracon"
+			(at 171.45 73.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(instances
 			(project "ErgoDoxCustom"
