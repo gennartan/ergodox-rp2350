@@ -3854,7 +3854,7 @@
 				)
 			)
 		)
-		(property "Value" "R_0805_2012Metric"
+		(property "Value" "0R"
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(uuid "e5cd92cd-13c9-4510-b6d1-5ced0af985de")
@@ -3876,7 +3876,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "GPIO39 hand-identification strap, populate on RightHand only"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3899,7 +3899,62 @@
 				)
 			)
 		)
-		(attr smd)
+		(property "LCSC PN" "C96345"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d107c154-ec09-4f5f-841e-6ea392c7e482")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805JR-070RL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d121936-76b0-41a7-a5d1-9322b2c89709")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ea7b38e0-5f6e-4a25-b47c-a449d6d39e97")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Populate_LeftHand" "No"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "11e65913-e326-41d4-8285-8db42e910cce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Populate_RightHand" "Yes"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cbf5c13a-3f72-4e82-8ce8-91713f8ef28f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -3969,6 +4024,10 @@
 			(roundrect_rratio 0.243902)
 			(net "+3.3V")
 			(uuid "d92233a5-d520-41af-97e6-9d8de3063f89")
+		)
+		(variant
+			(name "RightHand")
+			(dnp no)
 		)
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
@@ -6517,7 +6576,7 @@
 				)
 			)
 		)
-		(property "Value" "R_0805_2012Metric"
+		(property "Value" "0R"
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(uuid "2d542942-1022-48b1-9c49-bb48720d04ba")
@@ -6539,7 +6598,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "GPIO39 hand-identification strap, populate on LeftHand only"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6559,6 +6618,61 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC PN" "C96345"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e40de55-2acb-4106-af49-b68eb88cf241")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805JR-070RL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bad97148-73df-455f-8a13-7e10797f864d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "31da0c39-d976-4bda-a3a0-87ccc6017841")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Populate_LeftHand" "Yes"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f91c180-a9c3-4f12-84ad-1ec26455a4bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Populate_RightHand" "No"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "766b011f-fbaa-468c-90ef-76000a3e0d6c")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -6632,6 +6746,10 @@
 			(roundrect_rratio 0.243902)
 			(net "GND")
 			(uuid "ec4277bc-663e-444a-9daa-bfc298202268")
+		)
+		(variant
+			(name "LeftHand")
+			(dnp no)
 		)
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"

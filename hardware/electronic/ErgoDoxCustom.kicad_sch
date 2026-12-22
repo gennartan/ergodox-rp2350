@@ -11566,6 +11566,10 @@
 				(path "/ec74a689-2190-4f38-8b01-2a5004f05ec1"
 					(reference "R99")
 					(unit 1)
+					(variant
+						(name "LeftHand")
+						(dnp no)
+					)
 				)
 			)
 		)
@@ -11673,6 +11677,10 @@
 				(path "/ec74a689-2190-4f38-8b01-2a5004f05ec1"
 					(reference "R100")
 					(unit 1)
+					(variant
+						(name "RightHand")
+						(dnp no)
+					)
 				)
 			)
 		)
