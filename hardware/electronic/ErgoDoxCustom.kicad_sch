@@ -1715,7 +1715,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "rp2350B:RP2350B-QFN80"
+		(symbol "Library:RP2350B-QFN80"
 			(pin_names
 				(offset 1.016)
 			)
@@ -2141,7 +2141,7 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin power_in line
 					(at -13.97 68.58 270)
 					(length 2.54)
 					(name "QSPI_IOVDD"
@@ -11007,7 +11007,7 @@
 		)
 	)
 	(symbol
-		(lib_id "rp2350B:RP2350B-QFN80")
+		(lib_id "Library:RP2350B-QFN80")
 		(at 100.33 109.22 0)
 		(unit 1)
 		(exclude_from_sim no)
