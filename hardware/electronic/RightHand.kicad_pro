@@ -79,39 +79,39 @@
       "drc_exclusions": [
         [
           "drill_out_of_range|197050000|42200000|73e87db1-af4e-4ce8-baee-6f705e4bf0f2|00000000-0000-0000-0000-000000000000",
-          ""
+          "U1 exposed GND pad 81 only, 0.20 mm plated thermal drill in 3x3 array. Confirm fab drilling, filling/capping and paste coverage before assembly."
         ],
         [
           "drill_out_of_range|197050000|43650000|1add77e6-d9a6-4701-9244-38a9bad36842|00000000-0000-0000-0000-000000000000",
-          ""
+          "U1 exposed GND pad 81 only, 0.20 mm plated thermal drill in 3x3 array. Confirm fab drilling, filling/capping and paste coverage before assembly."
         ],
         [
           "drill_out_of_range|197050000|45100000|95a47b99-f09a-4012-9103-9b352342edc9|00000000-0000-0000-0000-000000000000",
-          ""
+          "U1 exposed GND pad 81 only, 0.20 mm plated thermal drill in 3x3 array. Confirm fab drilling, filling/capping and paste coverage before assembly."
         ],
         [
           "drill_out_of_range|198500000|42200000|034414f7-5c8c-4855-b6c7-94b3415c5eda|00000000-0000-0000-0000-000000000000",
-          ""
+          "U1 exposed GND pad 81 only, 0.20 mm plated thermal drill in 3x3 array. Confirm fab drilling, filling/capping and paste coverage before assembly."
         ],
         [
           "drill_out_of_range|198500000|43650000|a16de4e7-7523-4834-8075-63f63930bf7d|00000000-0000-0000-0000-000000000000",
-          ""
+          "U1 exposed GND pad 81 only, 0.20 mm plated thermal drill in 3x3 array. Confirm fab drilling, filling/capping and paste coverage before assembly."
         ],
         [
           "drill_out_of_range|198500000|45100000|5d553698-41dd-46fe-b53c-f2a415d2d42b|00000000-0000-0000-0000-000000000000",
-          ""
+          "U1 exposed GND pad 81 only, 0.20 mm plated thermal drill in 3x3 array. Confirm fab drilling, filling/capping and paste coverage before assembly."
         ],
         [
           "drill_out_of_range|199950000|42200000|a190cefc-2230-497b-b4d4-8c12ed292597|00000000-0000-0000-0000-000000000000",
-          ""
+          "U1 exposed GND pad 81 only, 0.20 mm plated thermal drill in 3x3 array. Confirm fab drilling, filling/capping and paste coverage before assembly."
         ],
         [
           "drill_out_of_range|199950000|43650000|dba7689d-56bb-46a7-8050-24d182f93ad9|00000000-0000-0000-0000-000000000000",
-          ""
+          "U1 exposed GND pad 81 only, 0.20 mm plated thermal drill in 3x3 array. Confirm fab drilling, filling/capping and paste coverage before assembly."
         ],
         [
           "drill_out_of_range|199950000|45100000|449c7cf6-6f8e-49bc-b64a-d71aa26660b3|00000000-0000-0000-0000-000000000000",
-          ""
+          "U1 exposed GND pad 81 only, 0.20 mm plated thermal drill in 3x3 array. Confirm fab drilling, filling/capping and paste coverage before assembly."
         ]
       ],
       "meta": {
