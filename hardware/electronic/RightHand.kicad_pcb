@@ -16755,7 +16755,7 @@
 				)
 			)
 		)
-		(property "Value" "NCP1117-3.3_SOT223"
+		(property "Value" "TLV1117LV33DCYR"
 			(at 0 4.5 90)
 			(layer "F.Fab")
 			(uuid "285b75a1-3d3e-40e0-bd08-4f65781c80c0")
@@ -16766,7 +16766,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.onsemi.com/pub_link/Collateral/NCP1117-D.PDF"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv1117lv.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16792,7 +16792,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C6186"
+		(property "LCSC PN" "C15578"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
