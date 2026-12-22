@@ -5,6 +5,121 @@
 	(uuid "0e93d717-3c72-4130-9ab9-f39d645db153")
 	(paper "A4")
 	(lib_symbols
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Library:USB4105-GF-A-060"
 			(pin_names
 				(offset 1.016)
@@ -1766,6 +1881,35 @@
 			)
 			(embedded_fonts no)
 		)
+	)
+	(wire (pts (xy 35.56 165.1) (xy 45.72 165.1)) (stroke (width 0) (type default)) (uuid "70cf71b4-6917-487b-8bc5-55019cee31b0"))
+	(symbol (lib_id "power:PWR_FLAG") (at 35.56 165.1 0) (unit 1)
+ (in_bom yes) (on_board yes) (uuid "93db3082-f1ab-47a7-90d3-a69c08e8fed6")
+ (property "Reference" "#FLG01" (at 35.56 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Value" "PWR_FLAG" (at 35.56 161.29 0) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "5358e2f7-3a2e-42e3-8c99-b48fc6af25b9"))
+ (instances (project "ErgoDoxCustom" (path "/ec74a689-2190-4f38-8b01-2a5004f05ec1/ffba82c9-8a6d-44a3-8fb0-db38d7e619db" (reference "#FLG01") (unit 1))))
+	)
+	(symbol (lib_id "power:PWR_FLAG") (at 171.45 67.31 0) (unit 1)
+ (in_bom yes) (on_board yes) (uuid "435d3edb-9c2d-4ef4-9933-0c956ead15e0")
+ (property "Reference" "#FLG02" (at 171.45 67.31 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Value" "PWR_FLAG" (at 171.45 63.5 0) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "fdbcb30e-18e1-4265-b082-dfde0d422ede"))
+ (instances (project "ErgoDoxCustom" (path "/ec74a689-2190-4f38-8b01-2a5004f05ec1/ffba82c9-8a6d-44a3-8fb0-db38d7e619db" (reference "#FLG02") (unit 1))))
+	)
+	(symbol (lib_id "power:PWR_FLAG") (at 190.5 53.34 0) (unit 1)
+ (in_bom yes) (on_board yes) (uuid "3b7ca7b3-fe13-4e08-b077-01b0fe9768e8")
+ (property "Reference" "#FLG03" (at 190.5 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Value" "PWR_FLAG" (at 190.5 49.53 0) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "12e27247-f2cf-4837-9f9b-e46faab717cd"))
+ (instances (project "ErgoDoxCustom" (path "/ec74a689-2190-4f38-8b01-2a5004f05ec1/ffba82c9-8a6d-44a3-8fb0-db38d7e619db" (reference "#FLG03") (unit 1))))
+	)
+	(symbol (lib_id "power:PWR_FLAG") (at 99.06 125.73 0) (unit 1)
+ (in_bom yes) (on_board yes) (uuid "4c721d13-1fd0-487d-93c0-acf067c1829a")
+ (property "Reference" "#FLG04" (at 99.06 125.73 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Value" "PWR_FLAG" (at 99.06 121.92 0) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "7aba4284-5dec-4493-9086-7e8be8cb5b48"))
+ (instances (project "ErgoDoxCustom" (path "/ec74a689-2190-4f38-8b01-2a5004f05ec1/ffba82c9-8a6d-44a3-8fb0-db38d7e619db" (reference "#FLG04") (unit 1))))
 	)
 	(junction
 		(at 144.78 53.34)
