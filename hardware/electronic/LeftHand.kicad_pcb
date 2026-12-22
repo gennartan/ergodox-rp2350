@@ -5699,9 +5699,9 @@
 			(size 0.8 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/GPIO46_ADC6")
+			(net "unconnected-(U1-GPIO46_ADC6-Pad57)")
 			(pinfunction "GPIO46_ADC6")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "347ccd83-7ee1-432a-938c-64cabcde88d2")
 		)
 		(pad "58" smd roundrect
@@ -5709,9 +5709,9 @@
 			(size 0.8 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/GPIO47_ADC7")
+			(net "unconnected-(U1-GPIO47_ADC7-Pad58)")
 			(pinfunction "GPIO47_ADC7")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "b327d9a6-0676-4c8b-a80d-ab9cb7ecdf50")
 		)
 		(pad "59" smd roundrect
@@ -5821,7 +5821,7 @@
 			(roundrect_rratio 0.25)
 			(net "+3.3V")
 			(pinfunction "QSPI_IOVDD")
-			(pintype "bidirectional")
+			(pintype "power_in")
 			(uuid "23bb85ef-c8b1-4b78-adbb-a0c202900906")
 		)
 		(pad "70" smd roundrect
