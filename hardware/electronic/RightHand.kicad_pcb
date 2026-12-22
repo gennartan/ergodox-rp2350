@@ -30380,6 +30380,52 @@
 			)
 		)
 	)
+	(gr_text "UART LINK ONLY"
+		(at 103.38 37.25 0)
+		(layer "F.SilkS")
+		(uuid "0b867397-878b-42ea-8199-c8738e7e1255")
+		(effects
+			(font
+				(size 0.92 0.92)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "USB HOST"
+		(at 154.29 39.85 0)
+		(layer "F.SilkS")
+		(uuid "5e60ab73-e5ce-4888-91a6-caad1318044c")
+		(effects
+			(font
+				(size 0.92 0.92)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "UART LINK ONLY"
+		(at 103.38 35.35 0)
+		(layer "B.SilkS")
+		(uuid "147d8155-248a-4f64-b99f-67b1ed5b6251")
+		(effects
+			(font
+				(size 0.92 0.92)
+				(thickness 0.16)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "USB HOST"
+		(at 154.29 35.35 0)
+		(layer "B.SilkS")
+		(uuid "f89c38c7-0e8d-4c7f-9101-a527bb95c146")
+		(effects
+			(font
+				(size 0.92 0.92)
+				(thickness 0.16)
+			)
+			(justify mirror)
+		)
+	)
 	(segment
 		(start 171.475 32)
 		(end 172.225 32.75)
