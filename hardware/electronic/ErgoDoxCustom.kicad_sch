@@ -357,7 +357,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:Crystal_GND24"
+		(symbol "Library:Crystal_GND24_separate"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -428,7 +428,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "Crystal_GND24_0_1"
+			(symbol "Crystal_GND24_separate_0_1"
 				(polyline
 					(pts
 						(xy -2.54 2.286)
@@ -549,7 +549,7 @@
 					)
 				)
 			)
-			(symbol "Crystal_GND24_1_1"
+			(symbol "Crystal_GND24_separate_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 1.27)
@@ -8948,7 +8948,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Crystal_GND24")
+		(lib_id "Library:Crystal_GND24_separate")
 		(at 43.18 104.14 270)
 		(unit 1)
 		(exclude_from_sim no)
