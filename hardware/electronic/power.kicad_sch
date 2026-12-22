@@ -2724,7 +2724,7 @@
 		)
 		(uuid "afd0d0b8-8e66-4d19-a44e-f9c79ae65722")
 	)
-	(hierarchical_label "VREG_VIN"
+	(hierarchical_label "+3.3V"
 		(shape output)
 		(at 208.28 60.96 0)
 		(effects
@@ -2757,7 +2757,7 @@
 		)
 		(uuid "9b0fdbff-92a3-4872-9c04-dad0b0014673")
 	)
-	(hierarchical_label "VREG_FB"
+	(hierarchical_label "+1V1"
 		(shape output)
 		(at 208.28 67.31 0)
 		(effects
@@ -2768,7 +2768,7 @@
 		)
 		(uuid "a17ecb75-0ce2-4e73-86fe-721a7b4d8d6a")
 	)
-	(hierarchical_label "VREG_PGND"
+	(hierarchical_label "GND"
 		(shape output)
 		(at 208.28 80.01 0)
 		(effects
