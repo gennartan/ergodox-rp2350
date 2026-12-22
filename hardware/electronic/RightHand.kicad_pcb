@@ -1535,7 +1535,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "1f0d6c7f-8d35-4599-801c-2f15916c85fe")
-		(at 125.3025 50.4225 -90)
+		(at 125.3025 50.1625 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R21"
@@ -4590,7 +4590,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "4561a31f-91ea-41c7-94de-0d4d5c7f3742")
-		(at 215.125 54.0275 90)
+		(at 215.125 53.4075 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R42"
@@ -7386,7 +7386,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "5d9e7287-cf94-4e55-bb28-192824e9a7c5")
-		(at 107.12 51.6025 -90)
+		(at 107.12 51.4625 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R16"
@@ -9290,7 +9290,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "6be06bba-86d0-429f-99d3-609dbca1a114")
-		(at 105.13 51.6025 -90)
+		(at 105.13 51.4625 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R15"
@@ -9910,7 +9910,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "712a0e94-527f-4ba8-9d47-21462ac883cd")
-		(at 129.2025 50.4175 -90)
+		(at 129.2025 50.1575 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R23"
@@ -10065,7 +10065,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "744df081-0f57-41e4-8b27-f7459e4cb13b")
-		(at 212.125 54.0275 90)
+		(at 212.125 53.4075 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R11"
@@ -11443,7 +11443,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "8b03dd1b-3bc2-4cca-880d-8f90933db83b")
-		(at 123.4025 50.4225 -90)
+		(at 123.4025 50.1625 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R20"
@@ -12783,7 +12783,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "9c58745c-8aed-4086-ac68-67d8deda3689")
-		(at 121.4025 50.4225 -90)
+		(at 121.4025 50.1625 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R19"
@@ -13403,7 +13403,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "a52ecc79-f563-4b19-a7cd-999fb4881c56")
-		(at 213.625 54.0275 90)
+		(at 213.625 53.4075 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R41"
@@ -13714,7 +13714,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "a967a692-ebcf-4dcd-8f24-c8ec5eba8911")
-		(at 109.11 51.6025 -90)
+		(at 109.11 51.4625 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R17"
@@ -14801,7 +14801,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "c219d66e-d352-4255-be70-f095f5a7e62c")
-		(at 210.625 54.0275 90)
+		(at 210.625 53.4075 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R40"
@@ -14956,7 +14956,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "c40b5811-68c3-49e6-971a-157889e02258")
-		(at 127.3025 50.4225 -90)
+		(at 127.3025 50.1625 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R22"
@@ -17171,7 +17171,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "db286e20-8f7c-41c4-be9f-f2e1358d07fb")
-		(at 209.055 54.0275 90)
+		(at 209.055 53.4075 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R39"
@@ -18732,7 +18732,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "ef7a61a9-1db8-4821-abbc-f01ff765e7cd")
-		(at 111.1 51.6025 -90)
+		(at 111.1 51.4625 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R18"
@@ -43008,14 +43008,6 @@
 		(uuid "0a5e1085-a4ff-4a35-a808-517623131103")
 	)
 	(segment
-		(start 215.125 53.43)
-		(end 215.125 52.9)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/GPIO32")
-		(uuid "0b6e63d4-c6e8-40c3-a166-a88d7e872ba3")
-	)
-	(segment
 		(start 206.79002 57.279)
 		(end 205.56 58.50902)
 		(width 0.2)
@@ -43080,7 +43072,7 @@
 		(uuid "53d72f72-9c2a-49b4-b0bd-bc9cbf28fe67")
 	)
 	(segment
-		(start 216.05 54.355)
+		(start 216.05 53.825)
 		(end 216.05 55.35)
 		(width 0.2)
 		(layer "F.Cu")
@@ -43128,8 +43120,8 @@
 		(uuid "d93bdddc-2101-42ed-8bab-77f4f26cf54b")
 	)
 	(segment
-		(start 215.125 53.43)
-		(end 216.05 54.355)
+		(start 215.125 52.9)
+		(end 216.05 53.825)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/GPIO32")
@@ -44561,7 +44553,7 @@
 	)
 	(segment
 		(start 122.275 50.325)
-		(end 122.275 49.938614)
+		(end 122.275 49.578614)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/GPIO8")
@@ -44632,7 +44624,7 @@
 		(uuid "7501e073-88a5-4e41-a0ef-7dd9396a498b")
 	)
 	(segment
-		(start 124.975064 47.23855)
+		(start 124.615064 47.23855)
 		(end 154.95005 47.23855)
 		(width 0.2)
 		(layer "F.Cu")
@@ -44712,8 +44704,8 @@
 		(uuid "ec4875ad-0092-4588-80c7-f1698cf67247")
 	)
 	(segment
-		(start 122.275 49.938614)
-		(end 124.975064 47.23855)
+		(start 122.275 49.578614)
+		(end 124.615064 47.23855)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/GPIO8")
@@ -48060,7 +48052,7 @@
 		(uuid "971b01bf-fc34-4cdd-b24d-eb0ca5877094")
 	)
 	(segment
-		(start 209.055 53.43)
+		(start 209.055 52.9)
 		(end 209.055 50.945)
 		(width 0.2)
 		(layer "F.Cu")
@@ -48092,7 +48084,7 @@
 		(uuid "2a9652fb-2129-4814-9911-8bd114d74b87")
 	)
 	(segment
-		(start 209.676 54.051)
+		(start 209.676 53.521)
 		(end 209.676 55.017886)
 		(width 0.2)
 		(layer "F.Cu")
@@ -48244,8 +48236,8 @@
 		(uuid "d567791b-642d-4c49-a64b-3fa6187b1f76")
 	)
 	(segment
-		(start 209.055 53.43)
-		(end 209.676 54.051)
+		(start 209.055 52.9)
+		(end 209.676 53.521)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/GPIO28")
@@ -48316,7 +48308,7 @@
 		(uuid "012c2940-af48-48be-ab01-1437260c078f")
 	)
 	(segment
-		(start 211.325 54.13)
+		(start 211.325 53.6)
 		(end 211.325 54.938886)
 		(width 0.2)
 		(layer "F.Cu")
@@ -48324,8 +48316,8 @@
 		(uuid "2919aa47-b6c5-4e98-a838-011bf4730129")
 	)
 	(segment
-		(start 210.625 53.43)
-		(end 211.325 54.13)
+		(start 210.625 52.9)
+		(end 211.325 53.6)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/GPIO29")
@@ -48524,7 +48516,7 @@
 		(uuid "fb6e347b-7e50-4a81-b2a0-4908f0ab84ad")
 	)
 	(segment
-		(start 210.625 53.43)
+		(start 210.625 52.9)
 		(end 210.625 49.9421)
 		(width 0.2)
 		(layer "F.Cu")
@@ -48556,8 +48548,8 @@
 		(uuid "a757deb7-9549-4823-8d1d-e222067f13a5")
 	)
 	(segment
-		(start 212.125 53.43)
-		(end 212.9 54.205)
+		(start 212.125 52.9)
+		(end 212.9 53.675)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/GPIO30")
@@ -48612,7 +48604,7 @@
 		(uuid "35a9987d-9b60-4de1-96f8-ea98fdc9021b")
 	)
 	(segment
-		(start 212.125 53.43)
+		(start 212.125 52.9)
 		(end 212.125 50.378)
 		(width 0.2)
 		(layer "F.Cu")
@@ -48660,7 +48652,7 @@
 		(uuid "8a592313-b806-49fe-86a0-26ee9c4fae71")
 	)
 	(segment
-		(start 212.9 54.205)
+		(start 212.9 53.675)
 		(end 212.9 55.825)
 		(width 0.2)
 		(layer "F.Cu")
@@ -48844,7 +48836,7 @@
 		(uuid "43b05e2b-3816-455f-8314-01a09583a12f")
 	)
 	(segment
-		(start 213.625 53.43)
+		(start 213.625 52.9)
 		(end 213.625 50.792968)
 		(width 0.2)
 		(layer "F.Cu")
@@ -48900,8 +48892,8 @@
 		(uuid "71a3b506-2a9b-405c-9fe0-45a8a47968da")
 	)
 	(segment
-		(start 213.625 53.43)
-		(end 214.35 54.155)
+		(start 213.625 52.9)
+		(end 214.35 53.625)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/GPIO31")
@@ -48924,7 +48916,7 @@
 		(uuid "88738611-e19f-4568-850b-df9b16c9a0e5")
 	)
 	(segment
-		(start 214.35 54.155)
+		(start 214.35 53.625)
 		(end 214.35 55.825)
 		(width 0.2)
 		(layer "F.Cu")
