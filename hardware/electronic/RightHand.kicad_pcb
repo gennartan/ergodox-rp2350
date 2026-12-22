@@ -7862,12 +7862,13 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "634f3778-9fbd-427e-8a10-df4f11559145")
-		(at 191.98 32.6)
+		(at 185.48 29.52)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C8"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "623467cb-13c8-4f39-9735-2668b9ae80e1")
 			(effects
 				(font
@@ -29648,6 +29649,14 @@
 		(uuid "37118de2-419f-4f6c-b7ed-58dde4a6ba86")
 	)
 	(segment
+		(start 185.96 29.52)
+		(end 186.78 29.52)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "38fc2d68-7361-402b-9db0-b03ce6c70d8a")
+	)
+	(segment
 		(start 87.255 134.845)
 		(end 87.255 133.945)
 		(width 0.2)
@@ -30246,6 +30255,14 @@
 		(filling no)
 		(net "GND")
 		(uuid "674cf629-bd11-43c4-9234-f539d0f90006")
+	)
+	(via
+		(at 186.78 29.52)
+		(size 0.55)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "6cc9e2d2-f48c-4f52-85f5-381ca25fcaa8")
 	)
 	(via
 		(at 193.75 81)
@@ -31393,6 +31410,14 @@
 		(layer "F.Cu")
 		(net "+3.3V")
 		(uuid "47247ef7-b4d5-4831-9f97-32cb102372ab")
+	)
+	(segment
+		(start 185 30.995)
+		(end 185 29.52)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "+3.3V")
+		(uuid "4a289257-3552-42c7-aa7e-453a4c5731fa")
 	)
 	(segment
 		(start 194.6 43.05)
