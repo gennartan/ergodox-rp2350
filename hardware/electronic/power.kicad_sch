@@ -3570,7 +3570,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Library:C_0402_1005Metric_VREG"
 			(at 158.4452 77.47 0)
 			(effects
 				(font
@@ -4495,7 +4495,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Library:C_0402_1005Metric_VREG"
 			(at 145.7452 77.47 0)
 			(effects
 				(font
