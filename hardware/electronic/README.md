@@ -43,7 +43,7 @@ Both halves therefore need:
 ### Split UART assembly
 
 The split USB-C port `J2` carries UART on the cable's D− and D+ conductors.
-Populate two 0805 0 Ω resistors per PCB. Use the matching KiCad 10 assembly
+Populate two 220 Ω 0805 resistors per PCB (1%, LCSC C17557). Use the matching KiCad 10 assembly
 variant for both BOM and component position exports, with DNP parts excluded.
 
 | PCB | Assembly variant | Fit | J2 D− | J2 D+ |
@@ -54,6 +54,10 @@ variant for both BOM and component position exports, with DNP parts excluded.
 The default variant leaves all four links unpopulated. Fit only one pair per
 board. To swap a board's UART assignment, remove its fitted pair before
 installing the other pair.
+
+Each UART signal passes through 440 Ω in total, one resistor at each end.
+These resistors limit data-line contention. J2 still connects directly to
+shared VBUS and can backfeed a USB port. Use J2 only between keyboard halves.
 
 ## Local host power detection
 

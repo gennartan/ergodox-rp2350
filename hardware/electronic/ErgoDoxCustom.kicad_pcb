@@ -477,7 +477,7 @@
 				)
 			)
 		)
-		(property "Value" "0R"
+		(property "Value" "220R"
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -500,7 +500,7 @@
 				)
 			)
 		)
-		(property "Description" "0 ohm split UART link"
+		(property "Description" "220 ohm split UART series resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -523,7 +523,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C96345"
+		(property "LCSC PN" "C17557"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -534,7 +534,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805JR-070RL"
+		(property "MPN" "0805W8F2200T5E"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -545,7 +545,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6257,7 +6257,7 @@
 				)
 			)
 		)
-		(property "Value" "0R"
+		(property "Value" "220R"
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6280,7 +6280,7 @@
 				)
 			)
 		)
-		(property "Description" "0 ohm split UART link"
+		(property "Description" "220 ohm split UART series resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6303,7 +6303,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C96345"
+		(property "LCSC PN" "C17557"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6314,7 +6314,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805JR-070RL"
+		(property "MPN" "0805W8F2200T5E"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6325,7 +6325,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12143,7 +12143,7 @@
 				)
 			)
 		)
-		(property "Value" "0R"
+		(property "Value" "220R"
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12166,7 +12166,7 @@
 				)
 			)
 		)
-		(property "Description" "0 ohm split UART link"
+		(property "Description" "220 ohm split UART series resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12189,7 +12189,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C96345"
+		(property "LCSC PN" "C17557"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12200,7 +12200,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805JR-070RL"
+		(property "MPN" "0805W8F2200T5E"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12211,7 +12211,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16118,7 +16118,7 @@
 				)
 			)
 		)
-		(property "Value" "0R"
+		(property "Value" "220R"
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16141,7 +16141,7 @@
 				)
 			)
 		)
-		(property "Description" "0 ohm split UART link"
+		(property "Description" "220 ohm split UART series resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16164,7 +16164,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C96345"
+		(property "LCSC PN" "C17557"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16175,7 +16175,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805JR-070RL"
+		(property "MPN" "0805W8F2200T5E"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16186,7 +16186,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
