@@ -1779,7 +1779,7 @@
 		(descr "JST SH series connector, SM03B-SRSS-TB (http://www.jst-mfg.com/product/pdf/eng/eSH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST SH horizontal")
 		(property "Reference" "J4"
-			(at 0 -3.98 90)
+			(at 0 -3.83 90)
 			(layer "F.SilkS")
 			(uuid "9c4f0ebf-739f-4fe1-9716-048e511fd26f")
 			(effects
@@ -2204,7 +2204,7 @@
 		(descr "USB 2.0 Type C Receptacle, GCT, 16P, top mounted, horizontal, 5A: https://gct.co/files/drawings/usb4105.pdf")
 		(tags "USB C Type-C Receptacle SMD USB 2.0 16P 16C USB4105-15-A USB4105-15-A-060 USB4105-15-A-120 USB4105-GF-A USB4105-GF-A-060 USB4105-GF-A-120")
 		(property "Reference" "J1"
-			(at 4.37318 -8.855 0)
+			(at 4.37318 -9.455 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "50358feb-ea5a-4ced-9e3e-9d6588d7c03f")
@@ -10540,7 +10540,7 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R3"
-			(at 2.5 -0.35 90)
+			(at 3.1 -0.35 0)
 			(layer "F.SilkS")
 			(uuid "57f56480-b00d-4972-8a91-45800f789ab9")
 			(effects
@@ -11436,7 +11436,7 @@
 		(descr "USB 2.0 Type C Receptacle, GCT, 16P, top mounted, horizontal, 5A: https://gct.co/files/drawings/usb4105.pdf")
 		(tags "USB C Type-C Receptacle SMD USB 2.0 16P 16C USB4105-15-A USB4105-15-A-060 USB4105-15-A-120 USB4105-GF-A USB4105-GF-A-060 USB4105-GF-A-120")
 		(property "Reference" "J2"
-			(at 0 -8.925 180)
+			(at 0 -8.925 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "d1bb047c-2aaa-464c-8f5e-2865aafccd33")
@@ -14938,7 +14938,7 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R2"
-			(at 2.5 0.2 90)
+			(at 3.1 0.2 0)
 			(layer "F.SilkS")
 			(uuid "333f055f-f457-4c04-bfba-846ce431e211")
 			(effects
@@ -32792,8 +32792,8 @@
 		(layer "Edge.Cuts")
 		(uuid "562bddb0-39e3-47b5-8dfc-fbb3419cbe57")
 	)
-	(gr_text "LEFT: FIT R91 R92"
-		(at 147 45.95 0)
+	(gr_text "LEFT FIT R91 R92 R99"
+		(at 145 35.35 0)
 		(layer "F.SilkS")
 		(uuid "7a2f877e-f758-495d-9bfe-1f060fc67d10")
 		(effects
@@ -32803,8 +32803,19 @@
 			)
 		)
 	)
+	(gr_text "BASE NAV SYM FN"
+		(at 133.199999 42.7 0)
+		(layer "F.SilkS")
+		(uuid "404e8fe2-2502-4758-802a-bb539b164b9d")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
 	(gr_text "USB HOST"
-		(at 107.87318 39.85 0)
+		(at 107.87 40.9 0)
 		(layer "F.SilkS")
 		(uuid "b54a1efb-5d99-4dfb-908e-413762cf2786")
 		(effects
@@ -32825,14 +32836,166 @@
 			)
 		)
 	)
+	(gr_text "IREF"
+		(at 162.17 138.35 0)
+		(layer "F.SilkS")
+		(uuid "3d0a64ff-eb86-42b9-9bbd-86964249b4f1")
+		(effects
+			(font
+				(size 0.95 0.95)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "SWD"
+		(at 43.25 46 0)
+		(layer "F.SilkS")
+		(uuid "abb12910-7d0d-4a7e-ab19-2976fb20ef14")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "BOOTSEL"
+		(at 170 39.2 0)
+		(layer "F.SilkS")
+		(uuid "75efadcd-7906-4988-a9b4-f528f1d09888")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "RESET"
+		(at 170 43.45 0)
+		(layer "F.SilkS")
+		(uuid "535fb81c-220d-4c1c-a99e-eda19d3c382c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "CLK"
+		(at 45.25 48.4 0)
+		(layer "B.SilkS")
+		(uuid "ae260fa1-d51b-4b23-bcb3-a336624b53fb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "GND"
+		(at 45.25 50 0)
+		(layer "B.SilkS")
+		(uuid "55f76017-aa63-43ef-a09c-f89c364bf36c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "IO"
+		(at 45.25 51.6 0)
+		(layer "B.SilkS")
+		(uuid "660ad8f8-6daa-4dd7-9136-135371adc717")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "5V  /  ONE HOST ONLY"
+		(at 107.87 38 0)
+		(layer "B.SilkS")
+		(uuid "73786879-80af-4db6-a34b-cc419a002a0f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "D-  RX     D+  TX"
+		(at 158.78 38 0)
+		(layer "B.SilkS")
+		(uuid "81eb3813-7cf9-4456-82e1-b57403dd51b3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "CONNECT LINK BEFORE USB"
+		(at 158.78 40.5 0)
+		(layer "B.SilkS")
+		(uuid "6e65f17c-cec7-4c4e-a5aa-f7ccc3c54db3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "https://github.com/gennartan/ergodox-rp2350"
+		(at 80 47 0)
+		(layer "B.SilkS")
+		(uuid "a23b48cb-d899-4776-9f66-d85db318d24d")
+		(effects
+			(font
+				(size 1.1 1.1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "J4   SWD"
+		(at 46 46 0)
+		(layer "B.SilkS")
+		(uuid "788e111e-6664-4f91-8b33-ed65ab46549a")
+		(effects
+			(font
+				(size 1.15 1.15)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "FIT  R91  R92  R99"
+		(at 80 39.5 0)
+		(layer "B.SilkS")
+		(uuid "78c456b9-1e61-49c4-9f44-7475d1f09bc0")
+		(effects
+			(font
+				(size 1.15 1.15)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
 	(gr_text "USB HOST"
 		(at 107.87318 35.35 0)
 		(layer "B.SilkS")
 		(uuid "96ee828c-da7e-48ed-9420-5d698b949182")
 		(effects
 			(font
-				(size 0.92 0.92)
-				(thickness 0.16)
+				(size 1.25 1.25)
+				(thickness 0.2)
 			)
 			(justify mirror)
 		)
@@ -32843,8 +33006,32 @@
 		(uuid "a0208460-faee-4660-ae3b-878a392bf87c")
 		(effects
 			(font
-				(size 0.92 0.92)
-				(thickness 0.16)
+				(size 1.25 1.25)
+				(thickness 0.2)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "LEFT"
+		(at 80 36 0)
+		(layer "B.SilkS")
+		(uuid "671f8d81-1d49-463c-a532-bfd97c48243d")
+		(effects
+			(font
+				(size 1.6 1.6)
+				(thickness 0.24)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "ergodox rp2350"
+		(at 80 32.5 0)
+		(layer "B.SilkS")
+		(uuid "4f1d074c-93d6-45ff-af16-8cfeb5e68a04")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.3)
 			)
 			(justify mirror)
 		)
@@ -36710,6 +36897,38 @@
 		(uuid "b733e3e4-351d-47e9-bb2d-6ee03cb5e6d6")
 	)
 	(segment
+		(start 106.12318 35.21318)
+		(end 106.2 35.29)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/Power/CC2")
+		(uuid "06847693-7402-4ad5-81b6-a88d31831c37")
+	)
+	(segment
+		(start 106.2 35.54)
+		(end 105.66 35.54)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/Power/CC2")
+		(uuid "5f5788e7-1f9d-4caf-ac20-e35a65350f15")
+	)
+	(segment
+		(start 106.12318 33.375)
+		(end 106.12318 35.21318)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/Power/CC2")
+		(uuid "96ed195a-2f02-4492-931f-57de9564572f")
+	)
+	(segment
+		(start 105.66 35.54)
+		(end 105.15 36.05)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/Power/CC2")
+		(uuid "9842452a-811f-42dd-8fc1-0e5db9913c19")
+	)
+	(segment
 		(start 178.8 43.6)
 		(end 178.65 43.45)
 		(width 0.2)
@@ -38008,38 +38227,6 @@
 		(layer "B.Cu")
 		(net "USB_D-")
 		(uuid "e3274853-8dc2-4e66-a70b-b875ade64f19")
-	)
-	(segment
-		(start 106.12318 35.21318)
-		(end 106.2 35.29)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/Power/CC2")
-		(uuid "06847693-7402-4ad5-81b6-a88d31831c37")
-	)
-	(segment
-		(start 106.2 35.54)
-		(end 105.66 35.54)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "/Power/CC2")
-		(uuid "5f5788e7-1f9d-4caf-ac20-e35a65350f15")
-	)
-	(segment
-		(start 106.12318 33.375)
-		(end 106.12318 35.21318)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/Power/CC2")
-		(uuid "96ed195a-2f02-4492-931f-57de9564572f")
-	)
-	(segment
-		(start 105.66 35.54)
-		(end 105.15 36.05)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "/Power/CC2")
-		(uuid "9842452a-811f-42dd-8fc1-0e5db9913c19")
 	)
 	(segment
 		(start 187.9 153.203)
