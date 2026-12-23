@@ -16,7 +16,11 @@
         led0 = &led0;
         led1 = &led1;
         led2 = &led2;
-        led3 = &led3;
+    };
+
+    zephyr,user {
+        /* Q1 pulls low only when this hand's J1 supplies USB_IN. */
+        vbus-gpios = <&gpio0_hi 11 GPIO_ACTIVE_LOW>;
     };
 
     // Define keyboard key GPIOs
@@ -77,10 +81,6 @@
         led2: led_2 {
             gpios = <&gpio0_hi 10 GPIO_ACTIVE_LOW>;
             label = "Blue LED";
-        };
-        led3: led_3 {
-            gpios = <&gpio0_hi 11 GPIO_ACTIVE_LOW>;
-            label = "White LED";
         };
     };
 

@@ -15,17 +15,15 @@
 
 LOG_MODULE_REGISTER(kbd);
 
-#define LEDS 4
+#define LEDS 3
 #define LED0_NODE DT_ALIAS(led0)
 #define LED1_NODE DT_ALIAS(led1)
 #define LED2_NODE DT_ALIAS(led2)
-#define LED3_NODE DT_ALIAS(led3)
 
 static const struct gpio_dt_spec leds[LEDS] = {
     GPIO_DT_SPEC_GET(LED0_NODE, gpios),
     GPIO_DT_SPEC_GET(LED1_NODE, gpios),
     GPIO_DT_SPEC_GET(LED2_NODE, gpios),
-    GPIO_DT_SPEC_GET(LED3_NODE, gpios),
 };
 
 #define KEY_DEBOUNCE_MS 5
@@ -668,11 +666,35 @@ static int init_split_transport(bool receive_events)
 #endif
 }
 
-static int select_transport_mode(void)
+static int local_vbus_present(void)
 {
+    static const struct gpio_dt_spec vbus =
+        GPIO_DT_SPEC_GET(DT_PATH(zephyr_user), vbus_gpios);
+
+    if (!gpio_is_ready_dt(&vbus)) {
+        return -ENODEV;
+    }
+    int ret = gpio_pin_configure_dt(&vbus, GPIO_INPUT);
+    if (ret < 0) {
+        return ret;
+    }
+
+    /* R101 discharges C25 with a nominal 10 ms time constant. */
+    k_msleep(50);
+    return gpio_pin_get_dt(&vbus);
+}
+
+static int select_transport_mode(bool local_power)
+{
+    if (!local_power) {
+        LOG_INF("J1 unpowered, using UART for split TX");
+        transport_mode = KEYBOARD_TRANSPORT_UART;
+        return init_split_transport(false);
+    }
+
     int ret = init_usb_device();
 
-    if (ret == 0 && wait_for_usb_ready()) {
+    if (ret == 0 && (IS_ENABLED(CONFIG_ERGODOX_VBUS_DETECT) || wait_for_usb_ready())) {
         transport_mode = KEYBOARD_TRANSPORT_USB;
         /* Load once before enabling local scans or processing slave events. */
         ret = keyboard_config_init(false);
@@ -752,12 +774,23 @@ int main(void)
 {
     int ret;
 
-    bool configure;
+    bool local_power = true;
+    if (IS_ENABLED(CONFIG_ERGODOX_VBUS_DETECT)) {
+        ret = local_vbus_present();
+        if (ret < 0) {
+            LOG_ERR("Failed to read J1 power detector: %d", ret);
+            return ret;
+        }
+        local_power = ret != 0;
+    }
 
-    ret = configurator_mode_requested(&configure);
-    if (ret < 0) {
-        LOG_ERR("Failed to sample configurator boot chord: %d", ret);
-        return ret;
+    bool configure = false;
+    if (local_power) {
+        ret = configurator_mode_requested(&configure);
+        if (ret < 0) {
+            LOG_ERR("Failed to sample configurator boot chord: %d", ret);
+            return ret;
+        }
     }
     if (configure) {
         configurator_mode_run();
@@ -768,7 +801,7 @@ int main(void)
     k_work_init(&split_events_work, split_events_work_handler);
     k_work_init_delayable(&macro_work, macro_work_handler);
 
-    ret = select_transport_mode();
+    ret = select_transport_mode(local_power);
     if (ret != 0) {
         LOG_ERR("Failed to initialize keyboard transport: %d", ret);
         return ret;
