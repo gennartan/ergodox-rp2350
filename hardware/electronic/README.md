@@ -59,6 +59,20 @@ Each UART signal passes through 440 Ω in total, one resistor at each end.
 These resistors limit data-line contention. J2 still connects directly to
 shared VBUS and can backfeed a USB port. Use J2 only between keyboard halves.
 
+## Connector ESD protection
+
+Fit eight [TI TPD1E05U06DPYR](https://www.ti.com/lit/ds/symlink/tpd1e05u06.pdf)
+devices per hand (LCSC C436349, DPY package). Check polarity in the assembly
+preview. Pin 1 connects to the protected line and pin 2 connects to ground.
+
+| Port | D+ | D− | CC1 | CC2 | Power |
+| --- | --- | --- | --- | --- | --- |
+| J1 host | U6 | U7 | U8 | U9 | U10 on local USB_IN |
+| J2 split | U11 | U12 | Unused | Unused | U13 on shared VBUS |
+
+These devices clamp electrostatic transients. They cannot block sustained
+overvoltage or reverse current, or limit inrush when connecting a second hand.
+
 ## Local host power detection
 
 The shared power schematic senses J1 `USB_IN` before U5 and D15. Q1
