@@ -3489,6 +3489,11 @@
 		(color 0 0 0 0)
 		(uuid "f7771239-92d2-4f95-aae0-c2bae08563e4")
 	)
+	(junction
+		(at 35.56 21.59)
+		(diameter 0)
+		(uuid "e5483808-c4db-4eb7-b5db-1e21714243b0")
+	)
 	(no_connect
 		(at 134.62 177.8)
 		(uuid "c82b977a-32eb-4f3d-8333-be95795cdb7f")
@@ -5852,6 +5857,34 @@
 			(xy 135.89 170.18)
 		)
 		(uuid "cb5dc7ba-056a-4c27-9ae4-4530ba46f17d")
+	)
+	(wire
+		(pts
+			(xy 24.13 21.59)
+			(xy 35.56 21.59)
+		)
+		(uuid "fe56344a-dcca-4073-96e0-eefa616c15a3")
+	)
+	(wire
+		(pts
+			(xy 24.13 21.59)
+			(xy 24.13 24.13)
+		)
+		(uuid "1d2e72ee-4fa6-4fb9-9129-42f884f81d73")
+	)
+	(wire
+		(pts
+			(xy 24.13 31.75)
+			(xy 24.13 34.29)
+		)
+		(uuid "a2330f3b-09d5-4568-93ad-0425561bcc0c")
+	)
+	(wire
+		(pts
+			(xy 24.13 34.29)
+			(xy 35.56 34.29)
+		)
+		(uuid "42852d6c-841d-4841-a5d6-5655ac10f5d0")
 	)
 	(text "HAND_SELECT: R99=L / R100=R (RP2350 GPIO39)"
 		(at 45.72 160.02 0)
@@ -11653,6 +11686,77 @@
 						(name "RightHand")
 						(dnp no)
 					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 24.13 27.94 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "94fc3831-c893-4764-95b7-e44110c13cd9")
+		(property "Reference" "C26"
+			(at 24.765 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 24.765 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 24.13 27.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 24.13 27.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 24.13 27.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC PN" "C1525"
+			(at 24.13 27.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "ErgoDoxCustom"
+				(path "ec74a689-2190-4f38-8b01-2a5004f05ec1"
+					(reference "C26")
+					(unit 1)
 				)
 			)
 		)
