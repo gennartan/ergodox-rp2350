@@ -30,11 +30,17 @@ config ERGODOX_SPLIT_UART_BAUDRATE
     default 1000000
     depends on ERGODOX_SPLIT_UART
 
+config ERGODOX_VBUS_DETECT
+    bool "Detect local USB power through Q1 on GPIO43"
+    help
+      Use the active-low J1 power detector for boot role selection.
+      Enable only on boards fitted with Q1, R101 and R102.
+
 config ERGODOX_USB_READY_TIMEOUT_MS
     int "USB ready timeout before falling back to UART"
     default 1500
     help
-      Time to wait at boot for the USB HID interface to become ready. If USB
+      Used only when VBUS detection is disabled. If USB
       initialization fails or the interface is not ready before this timeout,
       the firmware acts as the UART-sender half.
 

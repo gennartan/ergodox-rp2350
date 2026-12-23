@@ -55,6 +55,30 @@ The default variant leaves all four links unpopulated. Fit only one pair per
 board. To swap a board's UART assignment, remove its fitted pair before
 installing the other pair.
 
+## Local host power detection
+
+The shared power schematic senses J1 `USB_IN` before U5 and D15. Q1
+(2N7002, C8545) has its source grounded and its gate pulled down by
+R101 (10 kΩ, C25744). R102 (4.7 kΩ, C25900) pulls the drain up to
+3.3 V. The drain drives `VBUS_N` on U1 pin 54 (GPIO43).
+
+Enable `CONFIG_ERGODOX_VBUS_DETECT=y` in the firmware for **both**
+hands only after fitting the detector. Leave it disabled on earlier
+boards. At boot the firmware waits 50 ms for C25 to discharge through
+R101, then reads GPIO43 without internal pulls. A low level selects USB
+and split RX even if enumeration takes longer than 1.5 s. A high level
+selects split TX and skips USB, including the configurator boot chord.
+
+Connect J2 before power and use one J1 host at a time. To change hands,
+power down and restart the pair. This detector senses supply presence
+at boot. It cannot detect a data-only switch that maintains VBUS.
+
+For bring-up, check both feed directions with a current-limited supply.
+On the powered J1 side expect about 5 V at Q1 gate and near 0 V at the
+drain. On the split-powered side expect a discharged gate and about
+3.3 V at the drain. Check the inactive side after warm-up for leakage
+through D15 and U5. Confirm that GPIO43 stays high there during a reset.
+
 ## Cherry MX switch clearance
 
 The shared hot-swap footprint defines a 16.10 mm square courtyard centered on

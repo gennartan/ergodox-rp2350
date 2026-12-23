@@ -3490,8 +3490,12 @@
 		(uuid "f7771239-92d2-4f95-aae0-c2bae08563e4")
 	)
 	(no_connect
-		(at 134.62 170.18)
-		(uuid "9268c45f-4040-480a-98fd-4e14da6d040a")
+		(at 134.62 177.8)
+		(uuid "c82b977a-32eb-4f3d-8333-be95795cdb7f")
+	)
+	(no_connect
+		(at 134.62 180.34)
+		(uuid "eaa11ae8-6aec-48b1-98fc-e83d04bb4f30")
 	)
 	(wire
 		(pts
@@ -5842,6 +5846,13 @@
 		)
 		(uuid "e6054852-ea9c-4d87-9c5e-bb47aff42b42")
 	)
+	(wire
+		(pts
+			(xy 134.62 170.18)
+			(xy 135.89 170.18)
+		)
+		(uuid "cb5dc7ba-056a-4c27-9ae4-4530ba46f17d")
+	)
 	(text "HAND_SELECT: R99=L / R100=R (RP2350 GPIO39)"
 		(at 45.72 160.02 0)
 		(effects
@@ -5921,7 +5932,6 @@
 		)
 		(uuid "13aa3474-f964-4408-aa94-58d076eff58a")
 	)
-	(no_connect (at 134.62 177.8) (uuid "c82b977a-32eb-4f3d-8333-be95795cdb7f"))
 	(label "GPIO37"
 		(at 134.62 152.4 0)
 		(effects
@@ -5972,7 +5982,6 @@
 		)
 		(uuid "37b48bb5-6449-4061-9883-9dd0988f755b")
 	)
-	(no_connect (at 134.62 180.34) (uuid "eaa11ae8-6aec-48b1-98fc-e83d04bb4f30"))
 	(label "GPIO15"
 		(at 134.62 96.52 0)
 		(effects
@@ -6073,7 +6082,6 @@
 		)
 		(uuid "74062012-05d6-4a32-a893-7a4a1ff074fb")
 	)
-
 	(label "GPIO30"
 		(at 134.62 134.62 0)
 		(effects
@@ -6124,7 +6132,6 @@
 		)
 		(uuid "939ae101-fa85-4a95-9a96-90e7b4d24cf5")
 	)
-
 	(label "SWD"
 		(at 21.59 137.795 180)
 		(effects
@@ -6285,7 +6292,6 @@
 		)
 		(uuid "eebaf37b-8c53-44b9-938d-509536827fdc")
 	)
-
 	(label "GPIO29"
 		(at 134.62 132.08 0)
 		(effects
@@ -6506,6 +6512,17 @@
 			(justify left)
 		)
 		(uuid "31881818-5bb9-4a3d-b6a7-3c759983206f")
+	)
+	(global_label "VBUS_N"
+		(shape input)
+		(at 135.89 170.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2181a2be-f83b-4a1a-8913-4da136a72a27")
 	)
 	(sheet
 		(at 207.01 150.495)
